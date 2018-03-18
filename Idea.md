@@ -25,5 +25,4 @@ Both methods have advantages and disadvantages. The most remarkable one is that 
 
 In order to circumvent the lack of support for the opposite case is to combine both methods: Use binfmt_misc to open executable AppImages, and, as a fallback, have the MIME type ready. As binfmt_misc is most likely more robust, AppImageIntegrator should mark all AppImages it sees executable when the user decides to run them, to have the system use the binfmt_misc method on further invocations.
 
-
-
+**The first versions will support AppImages of type 2 exclusively.** The reason is it's by far more complicated to recognize type 1 AppImages, unless they have the magic bytes embedded (which is a SHALL but not a MUST, according to the [AppImageSpec](https://github.com/AppImage/AppImageSpec).
