@@ -1,1 +1,1 @@
-Welcome to the AppImageIntegrator wiki!
+Welcome to the AppImageLauncher wiki!
