@@ -2,13 +2,13 @@ On github installation, should match the package symbols
 The package is with _ (underline), but the code instructions are using - (hyphen). Please update.
 
 Using (don't work)
-> sudo dpkg -i appimagelauncher-*.deb
+sudo dpkg -i appimagelauncher-*.deb
 Output
 ~/Downloads$ sudo dpkg -i appimagelauncher-*.deb
 dpkg: error: cannot access archive 'appimagelauncher-*.deb': No such file or directory
 
 Changed just the hyphen to UNDERLINE (WORK)
-> sudo dpkg -i appimagelauncher_*.deb
+sudo dpkg -i appimagelauncher_*.deb
 Output
 ~/Downloads$ sudo dpkg -i appimagelauncher_*.deb
 Selecting previously unselected package appimagelauncher.
