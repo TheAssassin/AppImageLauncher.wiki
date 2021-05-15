@@ -16,9 +16,9 @@ There are two PPAs available for Ubuntu users, [`stable`](https://launchpad.net/
 To add the PPA to your system, you can execute the following commands:
 
 ```sh
-> sudo add-apt-repository ppa:appimagelauncher-team/stable
-> sudo apt update
-> sudo apt install appimagelauncher
+sudo add-apt-repository ppa:appimagelauncher-team/stable
+sudo apt update
+sudo apt install appimagelauncher
 ```
 
 For more information, please refer to the PPAs' websites:
