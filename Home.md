@@ -14,10 +14,17 @@ We do not support elementary os.
 - [Get the RPM here](https://github.com/TheAssassin/AppImageLauncher/releases/latest) 
 
 ## Unofficial (Arch or Arch based) (These are community maintained. AUR) 
+- Pacman
 
-  'sudo pacman -S appimagelauncher'  
+  - 'sudo pacman -S appimagelauncher'   
 
-You can also use yay. 
+- Pamac 
+
+  - 'pamac build appimagelauncher' if you have pamac installed 
+
+
+- Yay 
+  - 'yay -S appimagelauncher' 
 
 ## Manjaro 
 
