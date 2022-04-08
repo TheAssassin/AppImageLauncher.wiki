@@ -1,5 +1,6 @@
 Welcome to the AppImageLauncher wiki! It's an open wiki, and everyone is welcome to add and edit pages!
 
+  (Some distros have it preinstalled. Check it first then try this) 
 
 ## Install AppImageLauncher
 
@@ -12,9 +13,11 @@ We do not support elementary os.
 ## Fedora and other RPM distributions 
 - [Get the RPM here](https://github.com/TheAssassin/AppImageLauncher/releases/latest) 
 
-## Unofficial (Arch or Arch based)  (Some distros have it preinstalled. Check it first then try this) (These are community maintained. AUR) 
+## Unofficial (Arch or Arch based) (These are community maintained. AUR) 
 
   'sudo pacman -S appimagelauncher'  
+
+You can also use yay. 
 
 ## Manjaro 
 
