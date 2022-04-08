@@ -20,7 +20,7 @@ We do not support elementary os.
 
 - Pamac 
 
-  - 'pamac build appimagelauncher' if you have pamac installed 
+  - 'pamac build appimagelauncher' 
 
 
 - Yay 
@@ -30,7 +30,7 @@ We do not support elementary os.
 
    Preinstalled 
 
-If not use the command given for arch
+If not use the commands given for arch
 
 ## Other
 
