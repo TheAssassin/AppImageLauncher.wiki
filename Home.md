@@ -7,6 +7,12 @@ If you want to install AppImageLauncher on your system, please see the following
 
 - [Install on Ubuntu/Debian](https://github.com/TheAssassin/AppImageLauncher/wiki/Install-on-Ubuntu-or-Debian)
 
-## Unofficial (For other distributions) 
+## Unofficial (Arch or Arch based)  (Some distros have it preinstalled. Check it first then try this) (These are community maintained. AUR) 
 
-- [Arch/Arch based] 'sudo pacman -S appimagelauncher'  
+  'sudo pacman -S appimagelauncher'  
+
+## Manjaro 
+
+   Preinstalled 
+
+If not use the command given for arch
