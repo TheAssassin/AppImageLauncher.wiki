@@ -1,17 +1,1 @@
-# **AppimageLauncher**
-## by **AUR**
-
-Installation:-               
-
-
-By YAY:-
-
-***
-
-        yay -S appimagelauncher
-
-By Pamac:-
-
-***
-
-         pamac build appimagelauncher
+Moved to https://github.com/TheAssassin/AppImageLauncher/wiki
