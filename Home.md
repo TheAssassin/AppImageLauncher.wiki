@@ -13,18 +13,25 @@ We do not support elementary os.
 ## Fedora and other RPM distributions 
 - [Get the RPM here](https://github.com/TheAssassin/AppImageLauncher/releases/latest) 
 
-## Unofficial (Arch or Arch based) (These are community maintained. AUR) 
+## Unofficial (Arch or Arch based) (These are community maintained. AUR)
+
 - Pacman
 
-  - 'sudo pacman -S appimagelauncher'   
+  ```sh
+  sudo pacman -S appimagelauncher
+  ```
 
 - Pamac 
 
-  - 'pamac build appimagelauncher' 
-
+  ```sh
+  pamac build appimagelauncher
+  ```
 
 - Yay 
-  - 'yay -S appimagelauncher' 
+
+  ```sh
+  yay -S appimagelauncher
+  ```
 
 ## Manjaro 
 
