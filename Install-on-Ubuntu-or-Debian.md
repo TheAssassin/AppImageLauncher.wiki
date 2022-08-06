@@ -2,7 +2,7 @@ To install AppImageLauncher on Debian, Ubuntu and derivative distributions, ther
 
 On Ubuntu and derivatives, you can use one of the [PPAs](https://en.wikipedia.org/wiki/Ubuntu#Package_Archives) provided by [Peter Jonas](https://github.com/shoogle). This way, you receive updates automatically.
 
-On other Debian-based systems or if you do not want to use the PPAs, you can install AppImageLauncher manually using one of the `.deb` packages provided on the release page.
+On other Debian-based systems or if you do not want to use the PPAs, you can install AppImageLauncher manually using one of the `.deb` packages provided on [this latest release page](https://github.com/TheAssassin/AppImageLauncher/releases/latest).
 
 
 ## Use the PPAs
