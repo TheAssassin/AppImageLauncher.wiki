@@ -8,12 +8,12 @@ If you want to install AppImageLauncher on your system, please see the following
 
 - [Install on Ubuntu/Debian](https://github.com/TheAssassin/AppImageLauncher/wiki/Install-on-Ubuntu-or-Debian)
 
-We do not support elementary os. 
+We do not support Elementary OS. 
 
 ## Fedora and other RPM distributions 
 - [Get the RPM here](https://github.com/TheAssassin/AppImageLauncher/releases/latest) 
 
-## Unofficial (Arch or Arch based) (These are community maintained. AUR)
+## Unofficial (Arch or Arch-based) (These are community-maintained. AUR)
 
 - Pacman
 
@@ -37,8 +37,8 @@ We do not support elementary os.
 
    Preinstalled 
 
-If not use the commands given for arch
+If not, use the commands given for Arch.
 
 ## Other
 
-   In case your distro is not here you can search online. 'appimagelauncher for [your distro name]' On google, bing, duckduckgo etc. 
+   In case your distro is not here you can search online. 'appimagelauncher for [your distro name]' on Google, Bing, DuckDuckGo, etc. 
