@@ -13,7 +13,7 @@ We do not support Elementary OS.
 ## Fedora and other RPM distributions 
 - [Get the RPM here](https://github.com/TheAssassin/AppImageLauncher/releases/latest) 
 
-## Unofficial (Arch or Arch-based) (These are community-maintained. AUR)
+## Unofficial (Arch or Arch-based) (These are community-maintained AUR)
 
 - Pacman
 
