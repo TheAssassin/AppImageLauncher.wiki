@@ -1,44 +1,81 @@
-Welcome to the AppImageLauncher wiki! It's an open wiki, and everyone is welcome to add and edit pages!
+# AppImageLauncher Wiki
 
-  (Some distros have it preinstalled. Check it first then try this) 
+      [![AppImageLauncher logo](https://github.com/TheAssassin/AppImageLauncher/blob/master/resources/icons/hicolor/192x192/apps/AppImageLauncher.png?raw=true "Repository Home Page")](https://github.com/TheAssassin/AppImageLauncher)
 
-## Install AppImageLauncher
+Welcome! 🎉 This is an open wiki intended for easy sharing of helpful information from the userbase of AppImageLauncher, where everyone is welcome to add and edit pages.
 
-If you want to install AppImageLauncher on your system, please see the following pages:
+## Installation
 
-- [Install on Ubuntu/Debian](https://github.com/TheAssassin/AppImageLauncher/wiki/Install-on-Ubuntu-or-Debian)
+| 🗒️ **NOTE:** 🗒️ |
+|:-----------------|
+| _Some Linux and BSD distributions have begun including AppImageLauncher among their sets of preinstalled packages. Look and see if yours is one of them before continuing with the manual installation instructions below._ | 
 
-We do not support Elementary OS. 
+## DEB package (Debian and derivatives such as Ubuntu, Linux Mint, et al.)
 
-## Fedora and other RPM distributions 
-- [Get the RPM here](https://github.com/TheAssassin/AppImageLauncher/releases/latest) 
+Please visit the [Installing on Ubuntu/Debian](https://github.com/TheAssassin/AppImageLauncher/wiki/Install-on-Ubuntu-or-Debian) page.
 
-## Unofficial (Arch or Arch-based) (These are community-maintained AUR)
+## RPM package (RHEL/Fedora, SUSE, et al.)
 
-- Pacman
+We provide official RPM packages for download and installation of every tagged release on the repository's [Releases](https://github.com/TheAssassin/AppImageLauncher/releases/latest) page.
 
+## AUR package (Arch Linux and derivatives such as EndeavourOS, KaOS, et al.)
+
+AppImageLauncher is available as two community-maintained (unofficial) packages in the Arch User Repository (AUR).
+
+- [appimagelauncher](https://aur.archlinux.org/packages/appimagelauncher) – Tagged, stable releases
+- [appimagelauncher-git](https://aur.archlinux.org/packages/appimagelauncher-git) – Nightly builds
+
+Commands to install them using pacman and some of the more popular AUR helpers are:
+
+### Stable release
+
+- [Pacman](https://archlinux.org/pacman/)
   ```sh
   sudo pacman -S appimagelauncher
   ```
-
-- Pamac 
-
-  ```sh
-  pamac build appimagelauncher
-  ```
-
-- Yay 
-
+- [Yay](https://github.com/Jguer/yay)
   ```sh
   yay -S appimagelauncher
   ```
+- [Paru](https://github.com/morganamilo/paru)
+  ```sh
+  paru -S appimagelauncher
+  ```
 
-## Manjaro 
+### Nightly release
 
-   Preinstalled 
+- Pacman
+  ```sh
+  sudo pacman -S appimagelauncher-git
+  ```
+- Yay 
+  ```sh
+  yay -S appimagelauncher-git
+  ```
+- Paru
+  ```sh
+  paru -S appimagelauncher-git
+  ```
 
-If not, use the commands given for Arch.
+### Manjaro 
 
-## Other
+AppImageLauncher comes preinstalled on most editions of Manjaro. If it doesn't appear to be functioning, try a manual installation with [Pamac](https://wiki.manjaro.org/index.php/Pamac) using the following commands:
 
-   In case your distro is not here you can search online. 'appimagelauncher for [your distro name]' on Google, Bing, DuckDuckGo, etc. 
+- Stable release
+  ```sh
+  pamac build appimagelauncher
+  ```
+- Nightly release
+  ```sh
+  pamac build appimagelauncher-git
+  ```
+
+## Other package repositories
+
+   [![Packaging status](https://repology.org/badge/vertical-allrepos/appimagelauncher.svg)](https://repology.org/project/appimagelauncher/versions)
+
+## Unsupported distributions
+
+Regrettably, with limited developer resources, AppImageLauncher cannot be natively packaged for every Linux distribution. We are aware of a lack of support for the following distributions and would gladly welcome [pull requests](https://github.com/TheAssassin/AppImageLauncher/pulls) that provide the packaging toolchain and configuration for:
+
+- Elementary OS
