@@ -1,0 +1,1 @@
+[![Packaging status](https://repology.org/badge/tiny-repos/appimagelauncher.svg)](https://repology.org/project/appimagelauncher/versions) [![latest packaged version(s)](https://repology.org/badge/latest-versions/appimagelauncher.svg)](https://repology.org/project/appimagelauncher/versions)
