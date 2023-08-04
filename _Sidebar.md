@@ -22,3 +22,5 @@
   - [Desktop environment version](https://github.com/TheAssassin/AppImageLauncher/wiki/Find-information-about-distribution-and-desktop-environment#fetching-desktop-environment-version)
 
       [![AppImageLauncher logo](https://github.com/TheAssassin/AppImageLauncher/blob/master/resources/icons/hicolor/128x128/apps/AppImageLauncher.png?raw=true)](https://github.com/TheAssassin/AppImageLauncher "Repository Home Page")
+
+[![Translation status](https://translate.assassinate-you.net/widgets/appimagelauncher/-/287x66-black.png)](https://translate.assassinate-you.net/engage/appimagelauncher/ "AppImageLauncher Weblate")
