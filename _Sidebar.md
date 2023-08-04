@@ -1,6 +1,6 @@
 ## AppImageLauncher Wiki
 
-[![AppImageLauncher logo](https://github.com/TheAssassin/AppImageLauncher/blob/master/resources/icons/hicolor/160x160/apps/AppImageLauncher.png?raw=true)]()
+[![AppImageLauncher logo](https://github.com/TheAssassin/AppImageLauncher/blob/master/resources/icons/hicolor/128x128/apps/AppImageLauncher.png?raw=true)]()
 
 - [Theory of Operation](https://github.com/TheAssassin/AppImageLauncher/wiki/Idea)
 - [Getting Started](https://github.com/TheAssassin/AppImageLauncher/wiki/Home)
