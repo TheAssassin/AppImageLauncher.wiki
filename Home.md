@@ -29,10 +29,6 @@ Commands to install them using pacman and some of the more popular AUR helpers a
 
 ### Stable release
 
-- [Pacman](https://archlinux.org/pacman/)
-  ```sh
-  sudo pacman -S appimagelauncher
-  ```
 - [Yay](https://github.com/Jguer/yay)
   ```sh
   yay -S appimagelauncher
@@ -44,10 +40,6 @@ Commands to install them using pacman and some of the more popular AUR helpers a
 
 ### Nightly release
 
-- Pacman
-  ```sh
-  sudo pacman -S appimagelauncher-git
-  ```
 - Yay 
   ```sh
   yay -S appimagelauncher-git
