@@ -7,6 +7,9 @@ On other Debian-based systems or if you do not want to use the PPAs, you can ins
 
 ## Use the PPAs
 
+> [!WARNING]
+> Since April 2025, it is discussed to end PPA, that are currently broken. [More informations](https://github.com/TheAssassin/AppImageLauncher/discussions/706)
+
 **Note: The PPAs are only available for Ubuntu and other distros based on 19.04 and newer. If you use an older version, please skip to the next section.**
 
 There are two PPAs available for Ubuntu users, [`stable`](https://launchpad.net/~appimagelauncher-team/+archive/ubuntu/stable) and [`daily`](https://launchpad.net/~appimagelauncher-team/+archive/ubuntu/daily). `stable` provides the latest releases and is updated shortly after a release is made on GitHub. `daily` provides the latest and greatest but potentially unstable builds directly made from the development branch.
