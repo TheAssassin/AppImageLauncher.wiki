@@ -1,73 +1,73 @@
-# AppImageLauncher Wiki
+# AppImageLauncher ويكي
 
-      [![AppImageLauncher logo](https://github.com/TheAssassin/AppImageLauncher/blob/master/resources/icons/hicolor/192x192/apps/AppImageLauncher.png?raw=true "Repository Home Page")](https://github.com/TheAssassin/AppImageLauncher)
+      [![شعار AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher/blob/master/resources/icons/hicolor/192x192/apps/AppImageLauncher.png?raw=true "الصفحة الرئيسية للمستودع")](https://github.com/TheAssassin/AppImageLauncher)
 
-Welcome! 🎉 This is an open wiki intended for easy sharing of helpful information from the userbase of AppImageLauncher, where everyone is welcome to add and edit pages.
+مرحباً! 🎉 هذا موقع wiki مفتوح مخصص لسهولة مشاركة المعلومات المفيدة من قاعدة مستخدمي AppImageLauncher، حيث نرحب بالجميع لإضافة الصفحات وتحريرها.
 
-## Installation
+## تثبيت
 
-| 🗒️ **NOTE:** 🗒️ |
-|:-----------------|
-| _Some Linux and BSD distributions have begun including AppImageLauncher among their sets of preinstalled packages. Look and see if yours is one of them before continuing with the manual installation instructions below._ | 
+|  ⁇ ️ **ملاحظة:**  ⁇ ️ |
+|:-------------|
+| _بدأت بعض توزيعات Linux وBSD في تضمين AppImageLauncher ضمن مجموعات الحزم المثبتة مسبقًا. انظر وانظر ما إذا كان جهازك واحدًا منها قبل المتابعة مع تعليمات التثبيت اليدوية أدناه._ | 
 
-## DEB package (Debian and derivatives such as Ubuntu, Linux Mint, et al.)
+حزمة ## DEB (ديبيان ومشتقاته مثل Ubuntu، Linux Mint، et al.)
 
-Please visit the [Installing on Ubuntu/Debian](https://github.com/TheAssassin/AppImageLauncher/wiki/Install-on-Ubuntu-or-Debian) page.
+يرجى زيارة صفحة [التثبيت على Ubuntu/Debian](https://github.com/TheAssassin/AppImageLauncher/wiki/Install-on-Ubuntu-or-Debian).
 
-## RPM package (RHEL/Fedora, SUSE, et al.)
+حزمة ## RPM (RHEL/Fedora، SUSE، et al.)
 
-We provide official RPM packages for download and installation of every tagged release on the repository's [Releases](https://github.com/TheAssassin/AppImageLauncher/releases/latest) page.
+نحن نقدم حزم RPM رسمية لتنزيل وتثبيت كل إصدار تم وضع علامة عليه على صفحة [الإصدارات](https://github.com/TheAssassin/AppImageLauncher/releases/latest) الخاصة بالمستودع.
 
-## AUR package (Arch Linux and derivatives such as EndeavourOS, KaOS, et al.)
+حزمة ## AUR (Arch Linux ومشتقاته مثل EndeavourOS وKaOS وآخرون)
 
-AppImageLauncher is available as two community-maintained (unofficial) packages in the Arch User Repository (AUR).
+يتوفر AppImageLauncher كحزمتين (غير رسميتين) تتم صيانتهما بواسطة المجتمع في Arch User Repository (AUR).
 
-- [appimagelauncher](https://aur.archlinux.org/packages/appimagelauncher) – Tagged, stable releases
-- [appimagelauncher-git](https://aur.archlinux.org/packages/appimagelauncher-git) – Nightly builds
+- [appimagelauncher](https://aur.archlinux.org/packages/appimagelauncher) – الموسومة، الإصدارات المستقرة
+- [appimagelauncher-git](https://aur.archlinux.org/packages/appimagelauncher-git) – يبني ليلاً
 
-Commands to install them using pacman and some of the more popular AUR helpers are:
+أوامر تثبيتها باستخدام pacman وبعض مساعدي AUR الأكثر شيوعًا هي:
 
-### Stable release
+### إصدار مستقر
 
-- [Yay](https://github.com/Jguer/yay)
-  ```sh
+- [ياي](https://github.com/Jguer/yay)
+  ```ough`sh
   yay -S appimagelauncher
-  ```
-- [Paru](https://github.com/morganamilo/paru)
-  ```sh
+  ```)`
+- [بارو](https://github.com/morganamilo/paru)
+  ```ough`sh
   paru -S appimagelauncher
-  ```
+  ```)`
 
-### Nightly release
+### الافراج ليلا
 
-- Yay 
-  ```sh
+- ياي 
+  ```ough`sh
   yay -S appimagelauncher-git
-  ```
-- Paru
-  ```sh
+  ```)`
+- بارو
+  ```ough`sh
   paru -S appimagelauncher-git
-  ```
+  ```)`
 
-### Manjaro 
+### مانجارو 
 
-AppImageLauncher comes preinstalled on most editions of Manjaro. If it doesn't appear to be functioning, try a manual installation with [Pamac](https://wiki.manjaro.org/index.php/Pamac) using the following commands:
+يأتي AppImageLauncher مثبتًا مسبقًا في معظم إصدارات Manjaro. إذا لم يبدو أنه يعمل، فجرّب التثبيت اليدوي باستخدام [Pamac](https://wiki.manjaro.org/index.php/Pamac) باستخدام الأوامر التالية:
 
-- Stable release
-  ```sh
-  pamac build appimagelauncher
-  ```
-- Nightly release
-  ```sh
-  pamac build appimagelauncher-git
-  ```
+- إطلاق مستقر
+  ```ough`sh
+  pamac بناء appimagelauncher
+  ```)`
+- الافراج ليلا
+  ```ough`sh
+  pamac بناء appimagelauncher-git
+  ```)`
 
-## Other package repositories
+## مستودعات الحزم الأخرى
 
-   [![Packaging status](https://repology.org/badge/vertical-allrepos/appimagelauncher.svg)](https://repology.org/project/appimagelauncher/versions)
+   [![حالة التعبئة والتغليف](https://repology.org/badge/vertical-allrepos/appimagelauncher.svg)](https://repology.org/project/appimagelauncher/versions)
 
-## Unsupported distributions
+## توزيعات غير مدعومة
 
-Regrettably, with limited developer resources, AppImageLauncher cannot be natively packaged for every Linux distribution. We are aware of a lack of support for the following distributions and would gladly welcome [pull requests](https://github.com/TheAssassin/AppImageLauncher/pulls) that provide the packaging toolchain and configuration for:
+لسوء الحظ، مع محدودية موارد المطورين، لا يمكن تجميع AppImageLauncher محليًا لكل توزيعة Linux. نحن ندرك نقص الدعم للتوزيعات التالية وسنرحب بكل سرور بـ [طلبات السحب] (https://github.com/TheAssassin/AppImageLauncher/pulls) التي توفر سلسلة أدوات التغليف والتكوين من أجل:
 
-- Elementary OS
+- نظام التشغيل الابتدائي
