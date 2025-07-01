@@ -8,7 +8,7 @@ On other Debian-based systems or if you do not want to use the PPAs, you can ins
 ## Use the PPAs
 
 > [!WARNING]
-> Since April 2025, it is discussed to end PPA, that are currently broken. [More informations](https://github.com/TheAssassin/AppImageLauncher/discussions/706)
+> Since April 2025, there is an active discussion to stop supporting the PPAs for Debian-based operating systems, and they are currently broken. [More informations](https://github.com/TheAssassin/AppImageLauncher/discussions/706)
 
 **Note: The PPAs are only available for Ubuntu and other distros based on 19.04 and newer. If you use an older version, please skip to the next section.**
 
