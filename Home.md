@@ -16,7 +16,7 @@ Please visit the [Installing on Ubuntu/Debian](https://github.com/TheAssassin/Ap
 
 ## RPM package (RHEL/Fedora, SUSE, et al.)
 
-We provide official RPM packages for download and installation of every tagged release on the repository's [Releases](https://github.com/TheAssassin/AppImageLauncher/releases/latest) page.
+We provide official RPM packages for download and installation of every tagged release on the repository's [Releases](https://github.com/TheAssassin/AppImageLauncher/releases) page.
 
 ## AUR package (Arch Linux and derivatives such as EndeavourOS, KaOS, et al.)
 
