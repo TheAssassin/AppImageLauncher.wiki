@@ -5,32 +5,6 @@ On Ubuntu and derivatives, you can use one of the [PPAs](https://en.wikipedia.or
 On other Debian-based systems or if you do not want to use the PPAs, you can install AppImageLauncher manually using one of the `.deb` packages provided on [this latest release page](https://github.com/TheAssassin/AppImageLauncher/releases/latest). To choose the appropriate `.deb` package for your Debian-based system, use [this table](https://github.com/TheAssassin/AppImageLauncher#system-wide-installation), under its `Compatible distributions` column.
 
 
-## Use the PPAs
-
-> [!WARNING]
-> Since April 2025, there is an active discussion to stop supporting the PPAs for Debian-based operating systems, and they are currently broken. [More information](https://github.com/TheAssassin/AppImageLauncher/discussions/706)
-
-**Note: The PPAs are only available for Ubuntu and other distros based on 19.04 and newer. If you use an older version, please skip to the next section.**
-
-There are two PPAs available for Ubuntu users, [`stable`](https://launchpad.net/~appimagelauncher-team/+archive/ubuntu/stable) and [`daily`](https://launchpad.net/~appimagelauncher-team/+archive/ubuntu/daily). `stable` provides the latest releases and is updated shortly after a release is made on GitHub. `daily` provides the latest and greatest but potentially unstable builds directly made from the development branch.
-
-**For the average user, we recommend using `stable`.**
-
-To add the PPA to your system, you can execute the following commands:
-
-```sh
-sudo apt install software-properties-common
-sudo add-apt-repository ppa:appimagelauncher-team/stable
-sudo apt update
-sudo apt install appimagelauncher
-```
-
-For more information, please refer to the PPAs' websites:
-
-- [`stable`](https://launchpad.net/~appimagelauncher-team/+archive/ubuntu/stable)
-- [`daily`](https://launchpad.net/~appimagelauncher-team/+archive/ubuntu/daily)
-
-
 ## Installing directly from GitHub
 
 **Note:** The main drawback from using GitHub is that you won't receive updates automatically. Please make sure to check the release page from time to time to download the latest and greatest versions.
