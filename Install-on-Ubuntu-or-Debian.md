@@ -1,9 +1,12 @@
 To install AppImageLauncher on Debian, Ubuntu and derivative distributions, you can install AppImageLauncher using one of the `.deb` packages provided on [this latest release page](https://github.com/TheAssassin/AppImageLauncher/releases/latest). To choose the appropriate `.deb` package for your Debian-based system, use [this table](https://github.com/TheAssassin/AppImageLauncher#system-wide-installation), under its `Compatible distributions` column.
 
+> [!warning]
+> There are currently no official repositories (or "PPAs") provided for AppImageLauncher. If you followed some other instructions which mention PPAs, please note those are outdated. Direct installation from GitHub is the only currently supported method.
 
 ## Installing directly from GitHub
 
-**Note:** The main drawback from using GitHub is that you won't receive updates automatically. Please make sure to check the release page from time to time to download the latest and greatest versions.
+> [!note]
+> Unlike when installing from a repository, using `.deb` packages directly from GitHub means you won't receive updates automatically. Please make sure to check the release page from time to time to download the latest and greatest versions.
 
 First, download the package suitable for your system. There's support for all still-supported Ubuntu releases, Debian oldstable and newer as well as all derivatives (e.g., Linux Mint) for 32-bit and 64-bit Intel/AMD CPU based systems (state: Feb 2020). For newer releases, we also support ARM devices (32-bit and 64-bit) such as the Raspberry Pi and the Pinebook.
 
