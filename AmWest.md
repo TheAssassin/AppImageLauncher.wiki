@@ -1,0 +1,1 @@
+https://github.com/AppImageLauncher.wiki.git
