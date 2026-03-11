@@ -20,7 +20,7 @@ If that is not possible, you can install the tool from the terminal using the fo
 # substitute your downloads folder's name, it might vary depending on your system language
 # on French systems, it's usually called Téléchargements, for example
 > cd ~/Downloads/
-> sudo dpkg -i appimagelauncher-*.deb
+> sudo dpkg -i appimagelauncher*.deb
 ```
 
 If you encounter error messages regarding missing dependencies, the following commands usually fix the problem:
